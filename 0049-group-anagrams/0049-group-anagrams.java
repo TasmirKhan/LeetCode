@@ -4,11 +4,19 @@ class Solution {
         Map<String,List<String>> map = new HashMap<>();
 
         for(String str : strs){
-            char[] arr = str.toCharArray();
-            Arrays.sort(arr);
-            String key = new String(arr);
+            int[] arr = new int[26];
+            for(char c : str.toCharArray()){
+                int x = c - 'a';
+                arr[x]++;
+            }            
+            StringBuilder key = new StringBuilder();
+            for(int i : arr){
+                key.append(i).append('#');
+            }
+            // Arrays.sort(arr);
+            // String key = new String(arr);
 
-            map.computeIfAbsent(key, k -> new ArrayList()).add(str);
+            map.computeIfAbsent(key.toString(), k -> new ArrayList()).add(str);
         }
 
         return new ArrayList<>(map.values());
