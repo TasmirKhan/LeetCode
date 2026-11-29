@@ -9,7 +9,7 @@ class Solution {
                 int x = c - 'a';
                 arr[x]++;
             }            
-            StringBuilder key = new StringBuilder();
+            StringBuilder key = new StringBuilder(52);
             for(int i : arr){
                 key.append(i).append('#');
             }
