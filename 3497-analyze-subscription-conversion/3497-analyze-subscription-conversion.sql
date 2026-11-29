@@ -1,19 +1,10 @@
 # Write your MySQL query statement below
-with subsUser as (
-    select user_id, round(avg(activity_duration),2) as paid_avg_duration
-    from UserActivity
-    where activity_type = "paid"
-    group by user_id
-),
-freeUser as (
-    select user_id, round(avg(activity_duration),2) as trial_avg_duration
-    from UserActivity
-    where activity_type = "free_trial"
-    group by user_id
-)
 
+select user_id,
+round(avg(if(activity_type = 'free_trial', activity_duration, null)),2) as trial_avg_duration,
+round(avg(if(activity_type = 'paid', activity_duration, null)), 2) as paid_avg_duration
 
-select s.user_id, f.trial_avg_duration, s.paid_avg_duration
-from subsUser s
-join freeUser f on s.user_id = f.user_id
+from UserActivity
+group by user_id
+having count(if(activity_type = 'free_trial',1,null)) > 0 and count(if(activity_type = 'paid',1,null)) > 0 
 order by user_id
