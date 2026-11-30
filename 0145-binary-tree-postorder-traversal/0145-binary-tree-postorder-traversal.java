@@ -14,15 +14,15 @@
  * }
  */
 class Solution {
-     public static void helper(TreeNode root, ArrayList<Integer> lst){
-        if(root == null) return;
-        helper(root.left,lst);
-        helper(root.right,lst);
+    private static void helper(TreeNode root, List<Integer> lst){
+        if(root == null) return ;
+        helper(root.left, lst);
+        helper(root.right, lst);
         lst.add(root.val);
     }
     public List<Integer> postorderTraversal(TreeNode root) {
-        ArrayList<Integer> lst = new ArrayList<>();
-        helper(root,lst);
+        List<Integer> lst = new ArrayList<>();
+        helper(root, lst);
         return lst;
     }
 }
