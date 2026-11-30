@@ -14,14 +14,12 @@
  * }
  */
 class Solution {
-    public static boolean helper(TreeNode p, TreeNode q){
-        if(p==null && q == null) return true;
-        if(p==null || q == null) return false;
-        if(p.val != q.val) return false;
-
-        return helper(p.left, q.right) && helper(p.right, q.left);
+    private static boolean helper(TreeNode l, TreeNode r){
+        if(l == null && r== null) return true;
+        if(l == null || r == null) return false;
+        if(l.val != r.val) return false;
+        return helper(l.left, r.right) && helper(l.right, r.left);
     }
-
     public boolean isSymmetric(TreeNode root) {
         return helper(root.left, root.right);
     }
