@@ -16,7 +16,6 @@
 class Solution {
     int preIndex = 0;
     public TreeNode buildTree(int[] preorder, int[] inorder) {
-        
         return helper(preorder, inorder, 0, inorder.length-1);
     }
 
