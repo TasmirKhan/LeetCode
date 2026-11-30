@@ -10,34 +10,34 @@
 public class Codec {
 
     // Encodes a tree to a single string.
-    private void helper(TreeNode root, StringBuilder sb){
-        
-        if(sb.length() > 0) sb.append(",");
-
+    public void helper(TreeNode root , StringBuilder sb){
+        if(sb.length() > 0) sb.append(',');
         if(root == null) {sb.append("#"); return ;}
+        
         sb.append(root.val);
+
         helper(root.left, sb);
         helper(root.right, sb);
     }
+
     public String serialize(TreeNode root) {
-        StringBuilder sb =new StringBuilder();
+        StringBuilder sb = new StringBuilder();
         helper(root, sb);
         return sb.toString();
     }
 
     // Decodes your encoded data to tree.
-    int index = 0;
+    int index ;
     public TreeNode deserialize(String data) {
+        index = 0;
         if(data == null || data.isEmpty()) return null;
         String[] arr = data.split(",");
-        index = 0;
         return build(arr);
     }
 
     private TreeNode build(String[] arr){
-        if(index >= arr.length ){ return null; }
-
-        String current = arr[index];        
+        if(index >= arr.length) return null;
+        String current = arr[index];
         index++;
 
         if(current.equals("#")) return null;
