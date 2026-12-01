@@ -1,23 +1,20 @@
 class Solution {
+    private void helper(int[][] image, int sr, int sc, int color, int target){
+        if( sr < 0 || sc < 0 || sr >= image.length || sc >= image[0].length || image[sr][sc] != target ) return ;
+        image[sr][sc] = color;
+        helper(image, sr+1, sc, color, target);
+        helper(image, sr-1, sc , color, target);
+        helper(image, sr, sc+1, color, target);
+        helper(image, sr, sc-1, color, target);
+        return ;
 
-    public void helper(int[][] arr, int a, int b, int color){
-       if(arr[a][b] == color) return ; // Base Condition (Prevent cycles of method calls)
-
-       int orgColor = arr[a][b];
-       arr[a][b] = color;
-
-       // Neighbours
-       if(a > 0 && arr[a-1][b] == orgColor){ helper(arr,a-1,b, color);}
-       if(b > 0 && arr[a][b-1] == orgColor){ helper(arr,a,b-1, color);}
-       if(a < arr.length-1 && arr[a+1][b] == orgColor){ helper(arr,a+1,b, color);}
-       if(b < arr[0].length-1 && arr[a][b+1] == orgColor){ helper(arr,a,b+1, color);}
-       
     }
 
-    public int[][] floodFill(int[][] img, int sr, int sc, int color) {
-        // Approach Array simulation
+    public int[][] floodFill(int[][] image, int sr, int sc, int color) {
 
-        helper(img, sr, sc, color);
-        return img;
+        int target = image[sr][sc];
+        if(target == color) return image;
+        helper(image, sr, sc, color, target);
+        return image;
     }
 }
