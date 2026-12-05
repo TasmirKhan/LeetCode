@@ -8,13 +8,13 @@ class Solution {
         set.add(s.charAt(i));
         int max = 0;
         while(j < n){
-           
-                while(set.contains(s.charAt(j))){
+                char c = s.charAt(j);
+                while(set.contains(c)){
                     set.remove(s.charAt(i));
                     i++;
                 }
             
-            set.add(s.charAt(j));
+            set.add(c);
             max = Math.max(max, j-i+1);
             j++;
         }
