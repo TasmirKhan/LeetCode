@@ -1,27 +1,33 @@
 class Solution {
     public void sortColors(int[] nums) {
-        int zero =0, one = 0 , two = 0;
-        int n = nums.length;
-        for(int num : nums){
-            if(num == 0){ zero++;}
-            else if(num == 1){one++;}
-            else two++;
+        int low = 0 , mid = 0, high = nums.length - 1;
+        while(mid <= high){
+            if(nums[mid] == 0){
+                int temp = nums[mid];
+                nums[mid] = nums[low];
+                nums[low] = temp;
+                mid++; low++;
+            }
+            else if(nums[mid] == 1 ){ mid++ ;}
+            else{
+                int temp = nums[mid];
+                nums[mid] = nums[high];
+                nums[high] = temp;
+                high--;
+            }
         }
-        int i = 0;
-        while(zero >0 && i<n){
-            nums[i] = 0;
-            i++;
-            zero--;
-        }
-        while(one >0 && i < n){
-            nums[i] = 1;
-            i++;
-            one--;
-        }
-        while(two >0 && i < n){
-            nums[i] = 2;
-            i++;
-            two--;
-        }
+
+        // int n = nums.length;
+        // int z = 0, o = 0, t = 0;
+        // int idx = 0;
+        // for(int i = 0 ; i < n ; i++){
+        //     if(nums[i] == 0) z++;
+        //     else if(nums[i] == 1) o++;
+        //     else t++;
+        // }
+
+        // while(z > 0){ nums[idx++] = 0; z--;}
+        // while(o > 0){ nums[idx++] = 1; o--;}
+        // while(t > 0){ nums[idx++] = 2; t--;}
     }
 }
