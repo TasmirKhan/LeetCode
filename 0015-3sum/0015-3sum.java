@@ -1,43 +1,42 @@
+import java.util.*;
+
 class Solution {
-    public List<List<Integer>> threeSum(int[] arr) {
+    public List<List<Integer>> threeSum(int[] nums) {
+        List<List<Integer>> res = new ArrayList<>();
+        Arrays.sort(nums); // Step 1: Sort the array
+        int n = nums.length;
 
-        ArrayList<List<Integer>> lst = new ArrayList<>();
-        Arrays.sort(arr);
-        for(int i = 0 ; i<arr.length ; i++){
-            if(i>0 && arr[i] == arr[i-1]) continue;
-            int left = i+1, right = arr.length-1;
-            while(left < right){
-                int sum = arr[i]+arr[left]+arr[right];
+        for (int i = 0; i < n - 2; i++) {
+            // Optimization: If the smallest number is > 0, no triplet can sum to 0
+            if (nums[i] > 0) break;
 
-                if(sum == 0 ){
-                    List<Integer> temp = Arrays.asList(arr[i],arr[left],arr[right]);
-                    lst.add(temp);
-                    left++; right--;
-                    while(left<right && arr[left] == arr[left-1]) left++;
-                    while(left<right && arr[right] == arr[right+1]) right--;
-                    
+            // Step 2: Skip duplicate values for the first element
+            if (i > 0 && nums[i] == nums[i - 1]) continue;
+
+            int left = i + 1;
+            int right = n - 1;
+
+            // Step 3: Two-pointer search for the remaining two elements
+            while (left < right) {
+                int sum = nums[i] + nums[left] + nums[right];
+
+                if (sum == 0) {
+                    res.add(Arrays.asList(nums[i], nums[left], nums[right]));
+
+                    // Step 4: Skip duplicate values for left and right pointers
+                    while (left < right && nums[left] == nums[left + 1]) left++;
+                    while (left < right && nums[right] == nums[right - 1]) right--;
+
+                    left++;
+                    right--;
+                } else if (sum < 0) {
+                    left++; // Need a larger sum
+                } else {
+                    right--; // Need a smaller sum
                 }
-
-                else if(sum<0)left++;
-                else{right--;}
-
             }
         }
-        return lst;
-        // HashSet<List<Integer>> lst = new HashSet<>();
-        // for(int i=0;i<nums.length;i++){
-        //     HashSet<Integer> set = new HashSet<>();
-        //     for(int j=i+1;j<nums.length;j++){
-               
-        //         if(set.contains(-(nums[i]+nums[j]))){
-        //             List<Integer> arrlst = Arrays.asList(nums[i], nums[j], -(nums[i]+nums[j]));
-        //             Collections.sort(arrlst);
-        //             lst.add(arrlst);
-        //         }
-        //         set.add(nums[j]);
-                
-        //     }
-        // }
-        // return new ArrayList<>(lst);
+
+        return res;
     }
 }
