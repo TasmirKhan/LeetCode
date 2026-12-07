@@ -1,19 +1,17 @@
 class Solution {
+    private void reverse(int[] nums, int i, int j){
+        while( i < j){
+            int temp = nums[i];
+            nums[i] = nums[j];
+            nums[j] = temp;
+            i++; j--;
+        }
+    }
     public void rotate(int[] nums, int k) {
-        int[] res = new int[nums.length];
-        k = k%nums.length;
-        int idx = 0;
-        for(int i = nums.length - k; i < nums.length ; i++){
-            res[idx++] = nums[i];
-        }
-        for(int i = 0 ; i < nums.length - k ; i++){
-            res[idx++] = nums[i];
-        }
-
-        for(int i = 0 ; i < nums.length ; i++){
-            nums[i] = res[i];
-        }
-
-
+        int n = nums.length;
+        k = k%n;
+        reverse(nums, 0, n-k-1);
+        reverse(nums,n-k, n-1);
+        reverse(nums, 0, n-1);
     }
 }
