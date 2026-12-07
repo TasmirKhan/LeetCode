@@ -7,7 +7,7 @@ class Solution {
         boolean[] arr = new boolean[n];
         for(int i = 0 ; i < n ; i++){
             char c = hamsters.charAt(i);
-           if (c == 'H' && (i == 0 || !arr[i - 1]) && (i == n - 1 || !arr[i + 1])) {
+            if(c == 'H'){
                 if(i == 0){
                     arr[i+1] = true; count++;
                 }
