@@ -16,7 +16,7 @@ class Solution {
                     arr[i+1] = true; count++;
                 }
 
-                if(i == n-1){
+                else{
                     if(arr[i-1]) continue;
                     arr[i-1] = true; count++;
                 }
