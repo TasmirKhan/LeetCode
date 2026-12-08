@@ -23,10 +23,13 @@ class Solution {
 
             long abs = Math.abs( leftAvg - rightAvg);
             
+            if(abs == 0) return i;
             if(abs < min){
                 min = abs;
                 res = i;
             }
+            
+
         }
         return res;
     }
