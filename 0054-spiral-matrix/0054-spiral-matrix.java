@@ -1,12 +1,9 @@
 class Solution {
     public List<Integer> spiralOrder(int[][] matrix) {
+        int top = 0, left = 0, bottom = matrix.length - 1, right = matrix[0].length - 1;
+        List<Integer> lst = new ArrayList<>();
 
-        ArrayList<Integer> lst = new ArrayList<>();
-
-        int top = 0 , left = 0, bottom = matrix.length-1 , right = matrix[0].length-1;
-
-        while(top <= bottom && left <= right){
-
+        while(top <= bottom && right >= left ){
             for(int col = left ; col <= right ; col++){
                 lst.add(matrix[top][col]);
             }
@@ -18,69 +15,51 @@ class Solution {
             right--;
 
             if(top <= bottom){
-                for(int col = right ; col >= left; col--){
-                    lst.add(matrix[bottom][col]);
-                }
-                bottom--;
+            for(int col = right; col >= left ; col--){
+                lst.add(matrix[bottom][col]);
             }
-
+            bottom--;
+            }
             if(left <= right){
-                for(int row = bottom; row >= top; row--){
-                    lst.add(matrix[row][left]);
-                }
-                left++;
+            for(int row = bottom ; row >= top ; row--){
+                lst.add(matrix[row][left]);
             }
-
+            left++;
+            }
         }
 
         return lst;
 
-
+        // int top = 0, bottom = matrix.length, right = 0, left = matrix[0].length;
+        // int i = 0 , j = 0;
         // List<Integer> lst = new ArrayList<>();
-        // int top = 0 , left = 0, bottom = matrix.length, right = matrix[0].length;
-        // int row = 0 , col = 0;
-        // while(top < bottom && left < right){
-        //     while(col < right ){
-        //         lst.add(matrix[row][col]);
-        //         col++;
+        // while(i >= top && i < bottom && j >= right && j < left){
+        //     while( j < left){
+        //         lst.add(matrix[i][j]);
+        //         j++;
         //     }
-        //     top++;
-        //     col--;
-        //     row++;
+        //     top++; j--; i++;
 
-        //     while(row < bottom){
-        //         lst.add(matrix[row][col]);
-        //         row++;
+        //     while(i < bottom){
+        //         lst.add(matrix[i][j]);
+        //         i++;
         //     }
-        //     right--;
-        //     row--;
-        //     col--;
+        //     left++; i--; j--;
 
-        //     if (top >= bottom || left >= right) {
-        //         break;
+        //     while(j >= right){
+        //         lst.add(matrix[i][j]);
+        //         j--;
         //     }
+        //     bottom--; j++; i--;
 
-        //     while(col >= left){
-        //         lst.add(matrix[row][col]);
-        //         col--;
+        //     while(i >= top){
+        //         lst.add(matrix[i][j]);
+        //         i--;
         //     }
-        //     col++;
-        //     row--;
-        //     bottom--;
-
-        //     if (top >= bottom || left >= right) {
-        //         break;
-        //     }
-
-        //     while(row >= top){
-        //         lst.add(matrix[row][col]);
-        //         row--;
-        //     }
-        //     row++;
-        //     col++;
-        //     left++;
-
+        //     right++; i--; j++;
+            
         // }
+
         // return lst;
     }
 }
