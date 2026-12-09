@@ -1,47 +1,27 @@
 class Solution {
     public int lengthOfLongestSubstring(String s) {
-        int n = s.length();
-        if(n == 0) return 0; if(n == 1) return 1;
-
-        HashSet<Character> set = new HashSet<>();
-        int i = 0, j = 1;
-        set.add(s.charAt(i));
+        if(s.length() == 0 ) return 0;
+        boolean[] x = new boolean[128];
         int max = 0;
-        while(j < n){
-                char c = s.charAt(j);
-                while(set.contains(c)){
-                    set.remove(s.charAt(i));
-                    i++;
+        int n = s.length();
+        int i = 0 , j = i+1;
+        x[s.charAt(i)] = true;
+
+        while( j < n){
+            if(!x[s.charAt(j)]){
+                x[s.charAt(j)] = true;
+            }
+            else{
+                max = Math.max(max, j-i);
+                while(i <  j && x[s.charAt(j)]){
+                    x[s.charAt(i)] = false; i++;
                 }
-            
-            set.add(c);
-            max = Math.max(max, j-i+1);
+                x[s.charAt(j)] = true;
+            }
             j++;
         }
 
-        return max;
-
-
-
-        // 2222222222222222. (only for letter)
-        // int n = s.length();
-        // if(n == 1) return 1;
-        // s = s.toLowerCase();
-        // boolean[] temp = new boolean[26];
-        // int i = 0;
-        // temp[s.charAt(i) - 'a'] = true;
-        // int j = 1;
-        // int max = 0;
-        // while(j < n){
-        //     if(temp[s.charAt(j) - 'a'] == true){
-        //         while(i < n && temp[s.charAt(j) - 'a']){ temp[s.charAt(i) - 'a'] = false; i++;}
-        //     }
-        //     temp[s.charAt(j) - 'a'] = true;
-        //     max = Math.max(max,j-i + 1);
-        //     j++;
-        // }
-
-        // return max;
+        return Math.max(max, j-i);
 
     }
 }
