@@ -15,6 +15,7 @@ class Solution {
 
         int[] s1freq = new int[26];
         int[] s2freq = new int[26];
+        
         for(int i = 0 ; i < m ; i++){
             s1freq[s1.charAt(i) - 'a']++;
             s2freq[s2.charAt(i) - 'a']++;
