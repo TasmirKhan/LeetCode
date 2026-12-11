@@ -1,33 +1,40 @@
 class Solution {
     public boolean canMakeSubsequence(String s, String t) {
-        int n = s.length(), m = t.length();
-        if (n > m) return false;
-        int[] left = new int[n + 1];
-        int[] right = new int[n + 1];
-        left[0] = -1;
+
+        int m = s.length();
+        int n = t.length();
+
+        int i0 = 0; // Without replacement
+        int i1 = 0; // With at most one replacement
+
         int j = 0;
-        for (int i = 0; i < n; i++) {
-            while (j < m && t.charAt(j) != s.charAt(i)) j++;
-            if (j == m) left[i + 1] = m;
-            else {
-                left[i + 1] = j;
-                j++;
+
+        while(i1 < m && j < n) {
+
+            // State 1: Try matching normally
+            if(s.charAt(i1) == t.charAt(j)) {
+                i1++;
             }
-        }
-        right[n] = m;
-        j = m - 1;
-        for (int i = n - 1; i >= 0; i--) {
-            while (j >= 0 && t.charAt(j) != s.charAt(i)) j--;
-            if (j < 0) right[i] = -1;
-            else {
-                right[i] = j;
-                j--;
+
+            // Reserve one position for replacement
+            i1 = Math.max(i1, i0 + 1);
+
+            // State 2: Match without replacement
+            if(s.charAt(i0) == t.charAt(j)) {
+                i0++;
             }
+
+            j++;
         }
-        if (left[n] < m) return true;
-        for (int i = 0; i < n; i++) {
-            if (left[i] < right[i + 1] - 1) return true;
-        }
-        return false;
+
+        return i1 == m;
+    
+    //    int i = 0 , j = 0;
+    //    while(i < s.length() && j < t.length()){
+    //     if(s.charAt(i) == t.charAt(j)) i++;
+    //     j++;
+    //    }
+
+    //    return i == s.length() || i == s.length()-1;
     }
 }
