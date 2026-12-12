@@ -18,11 +18,12 @@ class Solution {
         }
 
         if((max1 == 0 && max2 == 0) || (max2 == 0 && max3 == 0) || (max3 ==0 && max1 == 0)) return  0;
+
         long ans = max1 * max2 * max3;
+
         if(ans == 0){
             if(max1 == 0) return (long)max2*max3*100000;
             else if(max2 == 0) return (long)max1*max3*100000;
-            else return (long)max1*max2*100000;
         }
         return (long)max1*max2*100000;
     }
