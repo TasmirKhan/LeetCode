@@ -1,16 +1,13 @@
 class Solution {
-    public int[] twoSum(int[] nums, int target) {
-       int n = nums.length;
-       int left = 0 ;
-       int right = n-1;
-
-       while(left <= right){
-        int x = nums[left] + nums[right];
-        if(x > target){right--;}
-        else if(x < target){left++;}
-        else{ return new int[]{left+1,right+1};}
-       }
-
-       return new int[]{-1,-1};
+    public int[] twoSum(int[] numbers, int target) {
+        int n = numbers.length;
+        int low = 0 , high = n-1;
+        while(low < high){
+            int val = numbers[low] + numbers[high];
+            if(val == target) return new int[]{low+1, high+1};
+            else if(val > target) high--;
+            else low++;
+        }
+        return new int[]{-1,-1};
     }
 }
