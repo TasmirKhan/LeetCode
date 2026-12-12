@@ -3,13 +3,12 @@ class Solution {
         int[] sfreq = new int[26];
         int[] tfreq = new int[26];
 
-        for(char c : s.toCharArray()){
+        for(int i = 0 ; i < s.length() ; i++){
+            char c = s.charAt(i);
+            char c2 = t.charAt(i);
             sfreq[c - 'a']++;
+            tfreq[c2 - 'a']++;
         }        
-
-        for(char c : t.toCharArray()){
-            tfreq[c - 'a']++;
-        }
 
         int ans = 0;
         for(int i = 0 ; i < 26 ; i++){
