@@ -1,25 +1,41 @@
 class Solution {
     public int countPyramids(int[][] grid) {
-        int[][] flipped = grid.clone();
-        Collections.reverse(Arrays.asList(flipped));
-        return count(grid) + count(flipped);
+        int[][] reversedGrid = grid.clone();
+        Collections.reverse(Arrays.asList(reversedGrid));
+        
+        // Count both upright and upside-down pyramids
+        return countUpright(grid) + countUpright(reversedGrid);
     }
 
-    private int count(int[][] G) {
-        int n = G[0].length, ans = 0;
-        int[] prv = new int[n], cur = new int[n];
-        for (int[] row : G) {
-            cur[0] = row[0];
-            cur[n - 1] = row[n - 1];
-            for (int c = 1; c < n - 1; c++) {
-                int above = Math.min(prv[c], Math.min(prv[c - 1], prv[c + 1]));
-                cur[c] = row[c] * (above + 1);
-                ans += row[c] * above;
+    private int countUpright(int[][] matrix) {
+        int cols = matrix[0].length;
+        int totalPyramids = 0;
+        
+        int[] prevRow = new int[cols];
+        int[] currRow = new int[cols];
+        
+        for (int[] row : matrix) {
+            currRow[0] = row[0];
+            currRow[cols - 1] = row[cols - 1];
+            
+            for (int col = 1; col < cols - 1; col++) {
+                // Find the limiting pyramid height from the 3 cells directly above
+                int minSupportingHeight = Math.min(prevRow[col], Math.min(prevRow[col - 1], prevRow[col + 1]));
+                
+                if (row[col] == 1) {
+                    currRow[col] = minSupportingHeight + 1;
+                    totalPyramids += minSupportingHeight;
+                } else {
+                    currRow[col] = 0;
+                }
             }
-            int[] tmp = prv;
-            prv = cur;
-            cur = tmp;
+            
+            // Swap references 
+            int[] temp = prevRow;
+            prevRow = currRow;
+            currRow = temp;
         }
-        return ans;
+        
+        return totalPyramids;
     }
 }
