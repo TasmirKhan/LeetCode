@@ -1,6 +1,7 @@
 class MinStack {
-    Deque<Integer> st;
-    Deque<Integer> minst;
+    Deque<Integer> st; // normal stack 
+    Deque<Integer> minst; // minimum stack (minimum element so far)
+
     public MinStack() {
         st = new ArrayDeque();
         minst = new ArrayDeque();
@@ -8,7 +9,9 @@ class MinStack {
     
     public void push(int value) {
         st.push(value);
+        
         if(minst.isEmpty()){minst.push(value);}
+
         else{ minst.push(Math.min(minst.peek(), value));}
     }
     
