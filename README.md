@@ -1461,4 +1461,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/TasmirKhan/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/TasmirKhan/LeetCode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
