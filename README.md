@@ -619,6 +619,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/TasmirKhan/LeetCode/tree/master/0389-find-the-difference) |
 | [0476-number-complement](https://github.com/TasmirKhan/LeetCode/tree/master/0476-number-complement) |
 | [0645-set-mismatch](https://github.com/TasmirKhan/LeetCode/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/TasmirKhan/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0832-flipping-an-image](https://github.com/TasmirKhan/LeetCode/tree/master/0832-flipping-an-image) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/TasmirKhan/LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/TasmirKhan/LeetCode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -649,6 +650,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0504-base-7](https://github.com/TasmirKhan/LeetCode/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/TasmirKhan/LeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/TasmirKhan/LeetCode/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/TasmirKhan/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/TasmirKhan/LeetCode/tree/master/0836-rectangle-overlap) |
 | [0973-k-closest-points-to-origin](https://github.com/TasmirKhan/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/TasmirKhan/LeetCode/tree/master/0976-largest-perimeter-triangle) |
@@ -1034,6 +1036,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0589-n-ary-tree-preorder-traversal](https://github.com/TasmirKhan/LeetCode/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/TasmirKhan/LeetCode/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/TasmirKhan/LeetCode/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/TasmirKhan/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/TasmirKhan/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/TasmirKhan/LeetCode/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/TasmirKhan/LeetCode/tree/master/0743-network-delay-time) |
@@ -1070,6 +1073,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/TasmirKhan/LeetCode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0542-01-matrix](https://github.com/TasmirKhan/LeetCode/tree/master/0542-01-matrix) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/TasmirKhan/LeetCode/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/TasmirKhan/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/TasmirKhan/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/TasmirKhan/LeetCode/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/TasmirKhan/LeetCode/tree/master/0743-network-delay-time) |
