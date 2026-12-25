@@ -641,6 +641,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/TasmirKhan/LeetCode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/TasmirKhan/LeetCode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/TasmirKhan/LeetCode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/TasmirKhan/LeetCode/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/TasmirKhan/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0415-add-strings](https://github.com/TasmirKhan/LeetCode/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TasmirKhan/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1468,4 +1469,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/TasmirKhan/LeetCode/tree/master/0141-linked-list-cycle) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/TasmirKhan/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
