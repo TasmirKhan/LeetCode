@@ -4,15 +4,27 @@ class Solution {
         int n = bulbs.size();
         if(n <= 1) return bulbs;
         List<Integer> lst = new ArrayList<>();
-        Collections.sort(bulbs);
-        int i = 0, j = i+1;
-        while(j < n){
-            while(j < n && bulbs.get(j) == bulbs.get(i)) j++;
-            int x = j - i;
-            if(x%2 == 1) lst.add(bulbs.get(i));
-            i = j;
+
+        int[] arr = new int[101];
+        for(int i = 0 ; i < n ; i++){
+            arr[bulbs.get(i)]++;
+        }
+
+        for(int i = 0 ; i < 101; i++){
+            if(arr[i]%2 == 1){lst.add(i);}
         }
 
         return lst;
+
+        // Collections.sort(bulbs);
+        // int i = 0, j = i+1;
+        // while(j < n){
+        //     while(j < n && bulbs.get(j) == bulbs.get(i)) j++;
+        //     int x = j - i;
+        //     if(x%2 == 1) lst.add(bulbs.get(i));
+        //     i = j;
+        // }
+
+        // return lst;
     }
 }
