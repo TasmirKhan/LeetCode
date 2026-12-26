@@ -1,6 +1,6 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        // for the given constraint: 1 <= bulbs[i] <= 100 (this is the best approach)
+        
         int n = bulbs.size();
         if(n <= 1) return bulbs;
         List<Integer> lst = new ArrayList<>();
