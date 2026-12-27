@@ -537,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/TasmirKhan/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/TasmirKhan/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/TasmirKhan/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/TasmirKhan/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/TasmirKhan/LeetCode/tree/master/3959-check-good-integer) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/TasmirKhan/LeetCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Sorting
@@ -683,6 +684,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/TasmirKhan/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/TasmirKhan/LeetCode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/TasmirKhan/LeetCode/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/TasmirKhan/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/TasmirKhan/LeetCode/tree/master/3908-valid-digit-number) |
 | [3945-digit-frequency-score](https://github.com/TasmirKhan/LeetCode/tree/master/3945-digit-frequency-score) |
 | [3959-check-good-integer](https://github.com/TasmirKhan/LeetCode/tree/master/3959-check-good-integer) |
@@ -840,6 +842,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/TasmirKhan/LeetCode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/TasmirKhan/LeetCode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/TasmirKhan/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/TasmirKhan/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/TasmirKhan/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
