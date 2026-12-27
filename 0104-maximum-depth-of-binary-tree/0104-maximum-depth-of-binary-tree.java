@@ -15,9 +15,20 @@
  */
 class Solution {
     public int maxDepth(TreeNode root) {
-if(root == null) return 0;
-       int left = maxDepth(root.left);
-       int right = maxDepth(root.right);
-       return 1 + Math.max(left,right);
+        Queue<TreeNode> queue = new ArrayDeque<>();
+        if(root == null) return 0;
+        int depth = 0;
+        queue.add(root);
+        while(!queue.isEmpty()){
+            int n = queue.size();
+            while(n > 0){
+                TreeNode temp = queue.poll();
+                if(temp.left != null) queue.add(temp.left);
+                if(temp.right != null) queue.add(temp.right);
+                n--;
+            }
+            depth++;
+        }
+        return depth;
     }
 }
