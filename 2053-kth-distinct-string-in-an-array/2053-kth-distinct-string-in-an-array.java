@@ -6,18 +6,31 @@ class Solution {
         for(String c : nums){
             map.put(c, map.getOrDefault(c,0) + 1);
         }
-        Set<String> set = new HashSet<>();
-        for(int i = 0 ; i < n; i++){
-            if(map.get(nums[i]) == 1) set.add(nums[i]);
+
+        for(int i = 0 ; i < n ; i++){
+            if(map.get(nums[i]) == 1){
+                k--;
+                if(k == 0) return nums[i];
+            }
         }
 
-        String ans = "";
-        for(int i = 0 ; i < n && k > 0 ; i++ ){
-            if(set.contains(nums[i])){ k--; ans = nums[i]; }
-        }
-
-        if(k == 0) return ans;
         return "";
+
+        // for(String c : nums){
+        //     map.put(c, map.getOrDefault(c,0) + 1);
+        // }
+        // Set<String> set = new HashSet<>();
+        // for(int i = 0 ; i < n; i++){
+        //     if(map.get(nums[i]) == 1) set.add(nums[i]);
+        // }
+
+        // String ans = "";
+        // for(int i = 0 ; i < n && k > 0 ; i++ ){
+        //     if(set.contains(nums[i])){ k--; ans = nums[i]; }
+        // }
+
+        // if(k == 0) return ans;
+        // return "";
 
     }
 }
