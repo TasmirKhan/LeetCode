@@ -1,23 +1,12 @@
 class Solution {
     public int missingNumber(int[] nums) {
-         int n = nums.length;
-        // int real = (n*(n+1))/2;
-        // int sum = 0;
-        // for(int i = 0 ; i < nums.length ; i++){
-        //     sum += nums[i];
-        // }
-        // return real - sum;
+        int n = nums.length;
+        int sum = 0;
+        int exactsum = (n*(n+1))/2;
 
-        // Bitwise approach 2 traversal
-        int ans = 0;
-        for(int i = 1 ; i <= n ; i++){
-            ans ^= i;
+        for(int num : nums){
+            sum += num;
         }
-
-        for(int i = 0 ; i < n ; i++){
-            ans ^= nums[i];
-        }
-        
-        return ans;
+        return exactsum - sum;
     }
 }
