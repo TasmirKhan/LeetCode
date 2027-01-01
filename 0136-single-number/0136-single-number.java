@@ -1,9 +1,9 @@
 class Solution {
     public int singleNumber(int[] nums) {
-        int res = 0;
+        int xor = 0;
         for(int num : nums){
-            res ^= num;
+            xor ^= num;
         }
-        return res;
+        return xor;
     }
 }
