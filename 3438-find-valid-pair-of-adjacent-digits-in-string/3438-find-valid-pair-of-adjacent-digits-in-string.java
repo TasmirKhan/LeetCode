@@ -11,7 +11,9 @@ class Solution {
             int diff = prev - curr;
             if(prev != curr){
                 if(arr[prev - '0'] == (prev - '0') && arr[curr - '0'] == (curr - '0')){
-                   return ""+prev+curr;
+                    StringBuilder sb = new StringBuilder();
+                    sb.append(prev).append(curr);
+                    return sb.toString();
                 }
             }
         }
