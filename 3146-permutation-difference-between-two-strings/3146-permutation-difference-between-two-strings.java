@@ -1,19 +1,17 @@
 class Solution {
     public int findPermutationDifference(String s, String t) {
-        int n = s.length();
-        int res = 0;
         int[] arr = new int[26];
-        for(int i = 0 ; i < n ; i++){
-            int c = s.charAt(i) - 'a';
-            arr[c] = i;
+        int idx = 0;
+        int sum = 0;
+        for(char c : s.toCharArray()){
+            arr[c - 'a'] = idx++; 
         }
 
-        for(int i = 0 ; i < n ; i++){
-            int c = t.charAt(i) - 'a'; 
-            int temp = Math.abs(i - arr[c]);
-            res += temp;
+        for(int i = 0 ; i < t.length() ; i++){
+            char c = t.charAt(i);
+            int x = arr[c - 'a'];
+            sum += Math.abs(x - i);
         }
-
-        return res;
+        return sum ;
     }
 }
