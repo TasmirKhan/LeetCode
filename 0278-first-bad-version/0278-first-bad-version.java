@@ -14,7 +14,8 @@ public class Solution extends VersionControl {
             }
         }
         return low;
-
+        
+        // constraint are too large for linear search 
         // for(int i = n-1 ; i >= 0 ; i--){
         //     if(!isBadVersion(i)){ return i+1;}
         // }
