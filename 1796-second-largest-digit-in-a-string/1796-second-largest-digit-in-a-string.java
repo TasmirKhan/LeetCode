@@ -7,11 +7,10 @@ class Solution {
             if(Character.isDigit(s.charAt(i))){
                int x = s.charAt(i) - '0';
                if(x > a){ b = a; a = x;}
-               if(x > b && x != a){b = x; }
+               else if(x > b && x != a){b = x; }
                
             }
         }
-        if(a!= b) return b;
-        return -1;
+        return b;
     }
 }
